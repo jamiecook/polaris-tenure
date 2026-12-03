@@ -12,6 +12,7 @@ dependencies = [
     "pandas>=2.0",
     "pandera>=0.18",
     "popdelta @ git+https://github.com/jamiecook/popdelta.git",
+    "matplotlib>=3.8",
 ]
 
 [tool.setuptools.packages.find]

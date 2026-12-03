@@ -7,7 +7,7 @@ import pandas as pd
 
 
 def schema(columns: tuple[str, ...]) -> pa.DataFrameSchema:
-    return pa.DataFrameSchema({column: pa.Column(object, required=True, nullable=True) for column in columns}, strict=False)
+    return pa.DataFrameSchema({column: pa.Column(required=True, nullable=True) for column in columns}, strict=False)
 
 
 HOUSEHOLDS_SCHEMA = schema(("household_id", "Income", "Housing_unit_type", "Own_Home", "Number_of_Children", "Number_of_Females", "Number_of_Students"))

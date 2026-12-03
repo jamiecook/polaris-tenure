@@ -4,10 +4,12 @@
 
 from .changes import check_home_location_change, check_work_location_change
 from .estimates import estimate_time_in_home, estimate_time_in_job
+from .report import generate_application_report
 
 __all__ = [
     "check_home_location_change",
     "check_work_location_change",
     "estimate_time_in_home",
     "estimate_time_in_job",
+    "generate_application_report",
 ]
